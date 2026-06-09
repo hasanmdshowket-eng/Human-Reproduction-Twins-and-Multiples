@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Science of Multiples | วิทยาศาสตร์ของการเกิดแฝด</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Times New Roman Font Enforcement */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            /* Two-color combination background: Vivid Navy Blue and Bright Gold/Yellow */
+            background: linear-gradient(135deg, #1e3a8a 50%, #d97706 50%);
+            background-attachment: fixed;
+        }
+
+        .thai-text {
+            color: #1e40af; /* Dark blue for Thai text to distinguish */
+            font-weight: bold;
+        }
+        
+        .eng-text {
+            color: #4b5563; /* Gray for English text */
+            font-size: 0.95em;
+        }
+
+        /* Animation for diagrams */
+        .fade-in {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .custom-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .table-row-hover:hover {
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 min-h-screen text-gray-800">
+
+    <div class="max-w-5xl mx-auto custom-card fade-in mb-10">
+        
+        <!-- Header Section -->
+        <header class="bg-blue-900 text-white p-8 text-center border-b-8 border-yellow-500">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-wide">
+                วิทยาศาสตร์ของการเกิดแฝด
+            </h1>
+            <h2 class="text-2xl md:text-3xl text-yellow-300 italic">
+                The Science of Twins, Triplets & Quadruplets
+            </h2>
+            <p class="mt-4 text-lg">
+                สำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 3 (Grade 9 Summary Study Guide)
+            </p>
+        </header>
+
+        <main class="p-6 md:p-10">
+            
+            <!-- Intro -->
+            <div class="text-center mb-10 text-lg">
+                <p class="mb-2"><span class="thai-text text-xl">ปกติแล้ว มนุษย์จะมีลูกครั้งละ 1 คน (ไข่ 1 ใบ + อสุจิ 1 ตัว)</span></p>
+                <p class="eng-text text-lg">Normally, humans conceive one baby at a time (1 Egg + 1 Sperm).</p>
+                <p class="mt-4"><span class="thai-text">แต่การเกิด "แฝด" เกิดจากกลไกทางชีววิทยา 2 รูปแบบหลักๆ คือ:</span></p>
+                <p class="eng-text">But "multiples" happen due to two main biological mechanisms:</p>
+            </div>
+
+            <!-- Visual Mechanism Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                
+                <!-- Identical Twins -->
+                <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-500 shadow-sm">
+                    <h3 class="text-2xl font-bold text-blue-900 mb-2">1. แฝดแท้ (Identical Twins)</h3>
+                    <p class="text-gray-600 italic mb-4">Monozygotic (โมโนไซโกติก)</p>
+                    
+                    <!-- SVG Diagram -->
+                    <div class="flex flex-col items-center justify-center bg-white p-4 rounded-lg shadow-inner mb-4 h-48">
+                        <svg width="240" height="120" viewBox="0 0 240 120">
+                            <!-- Egg & Sperm -->
+                            <circle cx="40" cy="60" r="20" fill="#fca5a5" stroke="#ef4444" stroke-width="2"/>
+                            <path d="M 10 60 Q 25 50 30 60" fill="none" stroke="#3b82f6" stroke-width="2"/>
+                            <circle cx="30" cy="60" r="4" fill="#3b82f6"/>
+                            <!-- Arrow -->
+                            <line x1="70" y1="60" x2="100" y2="60" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+                            <!-- Zygote Splitting -->
+                            <circle cx="120" cy="60" r="15" fill="#c084fc"/>
+                            <!-- Split arrows -->
+                            <line x1="135" y1="50" x2="170" y2="30" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+                            <line x1="135" y1="70" x2="170" y2="90" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+                            <!-- Two Babies -->
+                            <circle cx="190" cy="25" r="15" fill="#c084fc"/>
+                            <circle cx="190" cy="95" r="15" fill="#c084fc"/>
+                            
+                            <!-- Arrow Def -->
+                            <defs>
+                                <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+                                  <path d="M0,0 L0,6 L9,3 z" fill="black" />
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><span class="thai-text">กลไก (Mechanism):</span> ไข่ 1 ใบ + อสุจิ 1 ตัว ผสมกันแล้ว <b>แบ่งตัว (Split)</b> เป็น 2 ส่วน <br><span class="eng-text">(1 egg + 1 sperm fertilize, then the zygote splits into two).</span></li>
+                        <li><span class="thai-text">DNA:</span> เหมือนกัน 100% <span class="eng-text">(100% Shared DNA).</span></li>
+                        <li><span class="thai-text">เพศ (Sex):</span> ต้องเป็นเพศเดียวกันเสมอ <span class="eng-text">(Always the same sex).</span></li>
+                    </ul>
+                </div>
+
+                <!-- Fraternal Twins -->
+                <div class="bg-green-50 p-6 rounded-xl border-l-4 border-green-500 shadow-sm">
+                    <h3 class="text-2xl font-bold text-green-900 mb-2">2. แฝดเทียม (Fraternal Twins)</h3>
+                    <p class="text-gray-600 italic mb-4">Dizygotic (ไดไซโกติก)</p>
+                    
+                    <!-- SVG Diagram -->
+                    <div class="flex flex-col items-center justify-center bg-white p-4 rounded-lg shadow-inner mb-4 h-48">
+                        <svg width="240" height="120" viewBox="0 0 240 120">
+                            <!-- Process 1 -->
+                            <circle cx="40" cy="30" r="15" fill="#fca5a5" stroke="#ef4444" stroke-width="2"/>
+                            <path d="M 15 30 Q 25 20 30 30" fill="none" stroke="#3b82f6" stroke-width="2"/>
+                            <circle cx="30" cy="30" r="3" fill="#3b82f6"/>
+                            <line x1="65" y1="30" x2="160" y2="30" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+                            <circle cx="180" cy="30" r="15" fill="#6ee7b7"/>
+
+                            <!-- Process 2 -->
+                            <circle cx="40" cy="90" r="15" fill="#fca5a5" stroke="#ef4444" stroke-width="2"/>
+                            <path d="M 15 90 Q 25 80 30 90" fill="none" stroke="#3b82f6" stroke-width="2"/>
+                            <circle cx="30" cy="90" r="3" fill="#3b82f6"/>
+                            <line x1="65" y1="90" x2="160" y2="90" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+                            <circle cx="180" cy="90" r="15" fill="#fde047"/>
+                        </svg>
+                    </div>
+
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><span class="thai-text">กลไก (Mechanism):</span> รังไข่ปล่อย ไข่ 2 ใบ + อสุจิ 2 ตัว เข้าผสมแยกกัน <br><span class="eng-text">(Ovaries release 2 eggs + 2 different sperm fertilize them).</span></li>
+                        <li><span class="thai-text">DNA:</span> เหมือนกันประมาณ 50% เหมือนพี่น้องทั่วไป <span class="eng-text">(~50% Shared DNA, like regular siblings).</span></li>
+                        <li><span class="thai-text">เพศ (Sex):</span> เพศเดียวกันหรือต่างเพศก็ได้ <span class="eng-text">(Can be same or different sex).</span></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Triplets & Quadruplets Section -->
+            <div class="bg-yellow-50 border-t-4 border-yellow-400 p-6 rounded-xl shadow-sm mb-12">
+                <h2 class="text-3xl font-bold text-yellow-900 mb-6 text-center">
+                    แฝดสาม และ แฝดสี่ เกิดขึ้นได้อย่างไร?<br>
+                    <span class="text-xl font-normal text-gray-700 italic">How do Triplets and Quadruplets form?</span>
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Polyzygotic -->
+                    <div class="bg-white p-4 rounded border border-gray-200">
+                        <div class="text-4xl text-center mb-2">🥚🥚🥚</div>
+                        <h4 class="font-bold text-lg thai-text text-center">แบบเทียมทั้งหมด (Polyzygotic)</h4>
+                        <p class="eng-text text-center mb-2">Multiple distinct eggs</p>
+                        <p class="text-sm">ปล่อยไข่ 3-4 ใบ และผสมกับอสุจิ 3-4 ตัว ทุกคนเป็นพี่น้องแฝดเทียมกันหมด (Release 3-4 eggs, fertilized by 3-4 sperm).</p>
+                    </div>
+                    <!-- Mixed -->
+                    <div class="bg-white p-4 rounded border border-gray-200">
+                        <div class="text-4xl text-center mb-2">🥚 🥚➡️👯</div>
+                        <h4 class="font-bold text-lg thai-text text-center">แบบผสม (Mixed Combo)</h4>
+                        <p class="eng-text text-center mb-2">Fraternal + Identical</p>
+                        <p class="text-sm">พบบ่อยที่สุด! ไข่ 2 ใบถูกผสม แต่มี 1 ใบที่แบ่งตัวเป็นแฝดแท้ ทำให้ได้แฝดแท้ 1 คู่ และแฝดเทียม 1 คน (2 eggs fertilized, but one splits into identical twins).</p>
+                    </div>
+                    <!-- Monozygotic -->
+                    <div class="bg-white p-4 rounded border border-gray-200">
+                        <div class="text-4xl text-center mb-2">🥚➡️👯➡️👯👯</div>
+                        <h4 class="font-bold text-lg thai-text text-center">แบบแท้ทั้งหมด (Monozygotic)</h4>
+                        <p class="eng-text text-center mb-2">Super-splitters</p>
+                        <p class="text-sm">หายากมาก! ไข่ 1 ใบ ผสมอสุจิ 1 ตัว แล้วแบ่งตัวซ้ำๆ จนได้ 3 หรือ 4 คน หน้าตาเหมือนกัน 100% (1 egg splits multiple times. Very rare!).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Table -->
+            <h2 class="text-2xl font-bold text-blue-900 mb-4 text-center">ตารางสรุปเปรียบเทียบ (Summary Table)</h2>
+            <div class="overflow-x-auto mb-12">
+                <table class="w-full text-left border-collapse bg-white rounded-lg overflow-hidden shadow">
+                    <thead>
+                        <tr class="bg-blue-900 text-white">
+                            <th class="p-3 border-b-2 border-blue-950">คุณสมบัติ (Features)</th>
+                            <th class="p-3 border-b-2 border-blue-950">แฝดแท้ (Identical / Monozygotic)</th>
+                            <th class="p-3 border-b-2 border-blue-950">แฝดเทียม (Fraternal / Dizygotic)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="table-row-hover border-b border-gray-200">
+                            <td class="p-3 font-bold">จุดเริ่มต้น <br><span class="eng-text font-normal">Origin</span></td>
+                            <td class="p-3">1 ไข่ + 1 อสุจิ (แล้วแบ่งตัว) <br><span class="eng-text">1 Egg + 1 Sperm (then splits)</span></td>
+                            <td class="p-3">2 ไข่ + 2 อสุจิ <br><span class="eng-text">2 Eggs + 2 Sperm</span></td>
+                        </tr>
+                        <tr class="table-row-hover border-b border-gray-200 bg-gray-50">
+                            <td class="p-3 font-bold">พันธุกรรม (DNA) <br><span class="eng-text font-normal">Genetics</span></td>
+                            <td class="p-3">เหมือนกันเกือบ 100% <br><span class="eng-text">~100% identical</span></td>
+                            <td class="p-3">เหมือนกัน 50% (เหมือนพี่น้องทั่วไป) <br><span class="eng-text">~50% (like standard siblings)</span></td>
+                        </tr>
+                        <tr class="table-row-hover border-b border-gray-200">
+                            <td class="p-3 font-bold">เพศ <br><span class="eng-text font-normal">Gender</span></td>
+                            <td class="p-3">เพศเดียวกันเสมอ (ชาย/ชาย หรือ หญิง/หญิง)<br><span class="eng-text">Always the same</span></td>
+                            <td class="p-3">เพศเดียวกัน หรือ ต่างเพศก็ได้<br><span class="eng-text">Can be same or different</span></td>
+                        </tr>
+                        <tr class="table-row-hover bg-gray-50">
+                            <td class="p-3 font-bold">สาเหตุหลัก <br><span class="eng-text font-normal">Main Cause</span></td>
+                            <td class="p-3">ความบังเอิญตามธรรมชาติ <br><span class="eng-text">Random natural chance</span></td>
+                            <td class="p-3">พันธุกรรม, อายุ, เทคโนโลยีเจริญพันธุ์ <br><span class="eng-text">Genetics, Age, IVF treatments</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Factors triggering multiples -->
+            <div class="bg-indigo-50 p-6 rounded-xl border border-indigo-200">
+                <h3 class="text-2xl font-bold text-indigo-900 mb-4">
+                    อะไรทำให้มีโอกาสเกิดแฝดมากขึ้น? <span class="text-lg font-normal italic text-indigo-700">(What triggers multiple births?)</span>
+                </h3>
+                <p class="mb-4 text-sm text-gray-600">*ปัจจัยเหล่านี้มักมีผลต่อการเกิดแฝดเทียม (Fraternal multiples are influenced by these factors):</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-3">🧬</span>
+                        <div>
+                            <h4 class="font-bold thai-text">พันธุกรรม (Genetics)</h4>
+                            <p class="eng-text">หากฝั่งแม่มีประวัติแฝดเทียม จะมีโอกาสปล่อยไข่หลายใบ (Hyperovulation history).</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-3">👩‍🦳</span>
+                        <div>
+                            <h4 class="font-bold thai-text">อายุของคุณแม่ (Maternal Age)</h4>
+                            <p class="eng-text">ผู้หญิงอายุ 35+ ร่างกายจะผลิตฮอร์โมนกระตุ้นรังไข่ (FSH) มากขึ้น ทำให้ไข่ตกหลายใบ (Higher FSH levels trigger multiple eggs).</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-3">🔬</span>
+                        <div>
+                            <h4 class="font-bold thai-text">เทคโนโลยีทางการแพทย์ (IVF/ART)</h4>
+                            <p class="eng-text">การทำเด็กหลอดแก้ว หรือใช้ยากระตุ้นการตกไข่ (Fertility treatments and embryo transfers).</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-3">📏</span>
+                        <div>
+                            <h4 class="font-bold thai-text">สรีระ (Height & BMI)</h4>
+                            <p class="eng-text">ผู้หญิงที่ตัวสูงหรือมีค่า BMI สูง มีอัตราการเกิดแฝดเทียมสูงกว่าเล็กน้อย (Higher insulin-like growth factor).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+        
+        <footer class="bg-gray-100 p-4 text-center text-sm text-gray-500 border-t border-gray-200">
+            <p>Designed for Grade 9 Bilingual Science Class | Biology Unit: Human Reproduction</p>
+        </footer>
+    </div>
+
+</body>
+</html>
